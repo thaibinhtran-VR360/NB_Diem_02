@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" hassounds="0" appversion="7.1.10" apprev="21009">
+  <panorama id="node1">
+    <input overlap="1" levelingpitch="0" levelbiashidpi="1.000" width="3000" levelingroll="0" levelbias="0.400" height="3000" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510">
+      <level width="3000" predecode="0" preload="0" height="3000"/>
+      <level width="1500" predecode="0" preload="0" height="1500"/>
+      <level width="750" predecode="0" preload="0" height="750"/>
+      <level width="375" predecode="1" preload="1" height="375"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="135.787">
+      <start projection="4" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="1"/>
+      <max scaletofit="1" fovfisheye="360" fovstereographic="330" tilt="90" fov="100" pan="360"/>
+    </view>
+    <userdata latitude="20.230724" heading="135.787" description="" longitude="105.906208" comment="" author="" source="" title="Điểm drone" altitude="165.95" info="" tags="D2" datetime="6/19/2025 2:22 PM" copyright="" nodeid="node1" customnodeid=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label border="1" enabled="1" bordercolor="0x000000" background="1" backgroundcolor="0xffffff" wordwrap="1" borderalpha="1" backgroundalpha="1" width="180" borderradius="1" textcolor="0x000000" height="20" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot target="-68.3861/0/100" description="" pan="146.623" id="Point01" skinid="ht_node" title="Điểm mặt đất 01" tilt="-50.7" distance="53.8279" url="{node2}"/>
+      <hotspot target="151.663/0/100" description="" pan="-11.2738" id="Point02" skinid="ht_node" title="Điểm mặt đất 05" tilt="-18.58" distance="207.955" url="{node6}"/>
+      <hotspot target="$fwd" description="" pan="48.9168" id="Point03" skinid="ht_node" title="Điểm mặt đất 03" tilt="-68.93" distance="26.2571" url="{node4}"/>
+      <hotspot target="$fwd" description="" pan="153.196" id="Point04" skinid="ht_node" title="Điểm mặt đất 02" tilt="-36.96" distance="86.422" url="{node3}"/>
+      <hotspot target="$fwd" description="" pan="-6.40295" id="Point05" skinid="ht_node" title="Điểm mặt đất 04" tilt="-18.81" distance="201.38" url="{node5}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve" zoomfov="40" zoomin="0" zoomafteroutfov="40" zoomafterinfov="140" zoomout="0" blendtime="1" zoomoutpause="1" zoomspeed="2" delay="none"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedwheel="0" contextfullscreen="1" zoomcentercursor="1" contextvr="1" dblclickfullscreen="0" lockedkeyboardzoom="0" sensitivity="8" simulatemass="1" lockedkeyboard="0" rubberband="0" hideabout="0" lockedmouse="0" speedwheel="1" invertcontrol="1" contextprojections="0" invertwheel="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input overlap="1" levelingpitch="0" levelbiashidpi="1.000" width="1472" levelingroll="0" levelbias="0.400" height="1472" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510">
+      <level width="1472" predecode="0" preload="0" height="1472"/>
+      <level width="736" predecode="0" preload="0" height="736"/>
+      <level width="368" predecode="1" preload="1" height="368"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-100.465">
+      <start projection="4" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="1"/>
+      <max scaletofit="1" fovfisheye="360" fovstereographic="330" tilt="90" fov="100" pan="360"/>
+    </view>
+    <userdata latitude="20.231167" heading="-100.465" description="" longitude="105.906000" comment="" author="" source="" title="Điểm mặt đất 01" altitude="-24.00" info="" tags="D2" datetime="6/19/2025 2:21 PM" copyright="" nodeid="node2" customnodeid=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label border="1" enabled="1" bordercolor="0x000000" background="1" backgroundcolor="0xffffff" wordwrap="1" borderalpha="1" backgroundalpha="1" width="180" borderradius="1" textcolor="0x000000" height="20" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot target="-4.85377/0/100" description="" pan="-271.95" id="Point01" skinid="ht_drone" title="Điểm drone" tilt="27.28" distance="53.8279" url="{node1}"/>
+      <hotspot target="-252.854/0/100" description="" pan="-89.6661" id="Point02" skinid="ht_node" title="Điểm mặt đất 02" tilt="-9.93" distance="32.8079" url="{node3}"/>
+      <hotspot target="$fwd" description="" pan="-244.37" id="Point03" skinid="ht_node_forward" title="Điểm mặt đất 03" tilt="-3.96" distance="61.2969" url="{node4}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve" zoomfov="40" zoomin="0" zoomafteroutfov="40" zoomafterinfov="140" zoomout="0" blendtime="1" zoomoutpause="1" zoomspeed="2" delay="none"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedwheel="0" contextfullscreen="1" zoomcentercursor="1" contextvr="1" dblclickfullscreen="0" lockedkeyboardzoom="0" sensitivity="8" simulatemass="1" lockedkeyboard="0" rubberband="0" hideabout="0" lockedmouse="0" speedwheel="1" invertcontrol="1" contextprojections="0" invertwheel="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input overlap="1" levelingpitch="0" levelbiashidpi="1.000" width="1472" levelingroll="0" levelbias="0.400" height="1472" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510">
+      <level width="1472" predecode="0" preload="0" height="1472"/>
+      <level width="736" predecode="0" preload="0" height="736"/>
+      <level width="368" predecode="1" preload="1" height="368"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-116.031">
+      <start projection="4" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="1"/>
+      <max scaletofit="1" fovfisheye="360" fovstereographic="330" tilt="90" fov="100" pan="360"/>
+    </view>
+    <userdata latitude="20.231417" heading="-116.031" description="" longitude="105.905833" comment="" author="" source="" title="Điểm mặt đất 02" altitude="-26.60" info="" tags="D2" datetime="6/19/2025 2:22 PM" copyright="" nodeid="node3" customnodeid=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label border="1" enabled="1" bordercolor="0x000000" background="1" backgroundcolor="0xffffff" wordwrap="1" borderalpha="1" backgroundalpha="1" width="180" borderradius="1" textcolor="0x000000" height="20" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot target="-256.689/0/100" description="" pan="-254.54" id="Point01" skinid="ht_node_forward" title="Điểm mặt đất 01" tilt="-13.32" distance="32.8079" url="{node2}"/>
+      <hotspot target="-160.114/0/100" description="" pan="-247.05" id="Point02" skinid="ht_node_forward" title="Điểm mặt đất 03" tilt="-4.78" distance="93.1651" url="{node4}"/>
+      <hotspot target="$fwd" description="" pan="-285.97" id="Point03" skinid="ht_drone" title="Điểm drone" tilt="15.95" distance="86.422" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve" zoomfov="40" zoomin="0" zoomafteroutfov="40" zoomafterinfov="140" zoomout="0" blendtime="1" zoomoutpause="1" zoomspeed="2" delay="none"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedwheel="0" contextfullscreen="1" zoomcentercursor="1" contextvr="1" dblclickfullscreen="0" lockedkeyboardzoom="0" sensitivity="8" simulatemass="1" lockedkeyboard="0" rubberband="0" hideabout="0" lockedmouse="0" speedwheel="1" invertcontrol="1" contextprojections="0" invertwheel="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input overlap="1" levelingpitch="0" levelbiashidpi="1.000" width="1472" levelingroll="0" levelbias="0.400" height="1472" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510">
+      <level width="1472" predecode="0" preload="0" height="1472"/>
+      <level width="736" predecode="0" preload="0" height="736"/>
+      <level width="368" predecode="1" preload="1" height="368"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-12.6116">
+      <start projection="4" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="1"/>
+      <max scaletofit="1" fovfisheye="360" fovstereographic="330" tilt="90" fov="100" pan="360"/>
+    </view>
+    <userdata latitude="20.230806" heading="-12.6116" description="" longitude="105.906444" comment="" author="" source="" title="Điểm mặt đất 03" altitude="-26.50" info="" tags="D2" datetime="6/19/2025 2:23 PM" copyright="" nodeid="node4" customnodeid=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label border="1" enabled="1" bordercolor="0x000000" background="1" backgroundcolor="0xffffff" wordwrap="1" borderalpha="1" backgroundalpha="1" width="180" borderradius="1" textcolor="0x000000" height="20" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot target="-263.952/0/100" description="" pan="30.5652" id="Point01" skinid="ht_node" title="Điểm mặt đất 02" tilt="0" distance="93.1651" url="{node3}"/>
+      <hotspot target="-2.40474/0/100" description="" pan="-156.704" id="Point02" skinid="ht_node" title="Điểm mặt đất 04" tilt="-6.43" distance="194.199" url="{node5}"/>
+      <hotspot target="$fwd" description="" pan="91.38" id="Point03" skinid="ht_drone" title="Điểm drone" tilt="26.98" distance="26.2571" url="{node1}"/>
+      <hotspot target="$fwd" description="" pan="36.4787" id="Point04" skinid="ht_node" title="Điểm mặt đất 01" tilt="0" distance="61.2969" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve" zoomfov="40" zoomin="0" zoomafteroutfov="40" zoomafterinfov="140" zoomout="0" blendtime="1" zoomoutpause="1" zoomspeed="2" delay="none"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedwheel="0" contextfullscreen="1" zoomcentercursor="1" contextvr="1" dblclickfullscreen="0" lockedkeyboardzoom="0" sensitivity="8" simulatemass="1" lockedkeyboard="0" rubberband="0" hideabout="0" lockedmouse="0" speedwheel="1" invertcontrol="1" contextprojections="0" invertwheel="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input overlap="1" levelingpitch="0" levelbiashidpi="1.000" width="1472" levelingroll="0" levelbias="0.400" height="1472" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510">
+      <level width="1472" predecode="0" preload="0" height="1472"/>
+      <level width="736" predecode="0" preload="0" height="736"/>
+      <level width="368" predecode="1" preload="1" height="368"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="152.062">
+      <start projection="4" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="1"/>
+      <max scaletofit="1" fovfisheye="360" fovstereographic="330" tilt="90" fov="100" pan="360"/>
+    </view>
+    <userdata latitude="20.229333" heading="152.062" description="" longitude="105.907444" comment="" author="" source="" title="Điểm mặt đất 04" altitude="-26.50" info="" tags="D2" datetime="6/19/2025 2:28 PM" copyright="" nodeid="node5" customnodeid=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label border="1" enabled="1" bordercolor="0x000000" background="1" backgroundcolor="0xffffff" wordwrap="1" borderalpha="1" backgroundalpha="1" width="180" borderradius="1" textcolor="0x000000" height="20" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot target="30.5652/0/100" description="" pan="170.6" id="Point01" skinid="ht_node_forward" title="Điểm mặt đất 03" tilt="-6.56" distance="194.199" url="{node4}"/>
+      <hotspot target="165.489/0/100" description="" pan="-1.81" id="Point02" skinid="ht_node_forward" title="Điểm mặt đất 05" tilt="-32.6" distance="6.77766" url="{node6}"/>
+      <hotspot target="$fwd" description="" pan="192.58" id="Point03" skinid="ht_drone" title="Điểm drone" tilt="19.38" distance="201.38" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve" zoomfov="40" zoomin="0" zoomafteroutfov="40" zoomafterinfov="140" zoomout="0" blendtime="1" zoomoutpause="1" zoomspeed="2" delay="none"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedwheel="0" contextfullscreen="1" zoomcentercursor="1" contextvr="1" dblclickfullscreen="0" lockedkeyboardzoom="0" sensitivity="8" simulatemass="1" lockedkeyboard="0" rubberband="0" hideabout="0" lockedmouse="0" speedwheel="1" invertcontrol="1" contextprojections="0" invertwheel="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input overlap="1" levelingpitch="0" levelbiashidpi="1.000" width="1472" levelingroll="0" levelbias="0.400" height="1472" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510">
+      <level width="1472" predecode="0" preload="0" height="1472"/>
+      <level width="736" predecode="0" preload="0" height="736"/>
+      <level width="368" predecode="1" preload="1" height="368"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="126.13">
+      <start projection="4" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="1"/>
+      <max scaletofit="1" fovfisheye="360" fovstereographic="330" tilt="90" fov="100" pan="360"/>
+    </view>
+    <userdata latitude="20.229278" heading="126.13" description="" longitude="105.907472" comment="" author="" source="" title="Điểm mặt đất 05" altitude="-22.60" info="" tags="D2" datetime="6/19/2025 2:28 PM" copyright="" nodeid="node6" customnodeid=""/>
+    <hotspots width="180" wordwrap="1" height="20" smoothmovement="0">
+      <label border="1" enabled="1" bordercolor="0x000000" background="1" backgroundcolor="0xffffff" wordwrap="1" borderalpha="1" backgroundalpha="1" width="180" borderradius="1" textcolor="0x000000" height="20" textalpha="1"/>
+      <polystyle bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot target="-175.441/0/100" description="" pan="138.96" id="Point01" skinid="ht_node_forward" title="Điểm mặt đất 04" tilt="-11.57" distance="6.77766" url="{node5}"/>
+      <hotspot target="159.563/0/100" description="" pan="169.06" id="Point02" skinid="ht_drone" title="Điểm drone" tilt="11.09" distance="207.955" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve" zoomfov="40" zoomin="0" zoomafteroutfov="40" zoomafterinfov="140" zoomout="0" blendtime="1" zoomoutpause="1" zoomspeed="2" delay="none"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedwheel="0" contextfullscreen="1" zoomcentercursor="1" contextvr="1" dblclickfullscreen="0" lockedkeyboardzoom="0" sensitivity="8" simulatemass="1" lockedkeyboard="0" rubberband="0" hideabout="0" lockedmouse="0" speedwheel="1" invertcontrol="1" contextprojections="0" invertwheel="0"/>
+  </panorama>
+  <masternode>
+    <userdata description="" tags="" copyright="" comment="" title="" author=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map index="0" mapmaxzoom="18" id="Map01" type="web" mapurltemplate="http://mt0.google.com/vt/lyrs=s&amp;hl=vi&amp;x={x}&amp;y={y}&amp;z={z}" title="" googlecustomstylecode="" mapprovider="custom" mapstyle="streets"/>
+</tour>
